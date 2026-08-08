@@ -1,0 +1,33 @@
+services:
+  - type: web
+    name: job-application-assistant-backend
+    env: docker
+    plan: starter
+    dockerfilePath: backend/Dockerfile
+    envVars:
+      - key: MONGO_URL
+        value: "mongodb+srv://<username>:<password>@<cluster>/<database>?retryWrites=true&w=majority"
+      - key: DB_NAME
+        value: "job_application_assistant"
+      - key: ANTHROPIC_API_KEY
+        value: ""
+      - key: CLAUDE_MODEL
+        value: "claude-sonnet-5"
+      - key: CLAUDE_MODEL_RESUME
+        value: "claude-opus-5"
+      - key: CORS_ORIGINS
+        value: "https://jainsidhanth.github.io"
+      - key: JSEARCH_API_KEY
+        value: ""
+      - key: JSEARCH_API_HOST
+        value: "jsearch.p.rapidapi.com"
+      - key: ADZUNA_APP_ID
+        value: ""
+      - key: ADZUNA_APP_KEY
+        value: ""
+      - key: REDDIT_CLIENT_ID
+        value: ""
+      - key: REDDIT_CLIENT_SECRET
+        value: ""
+      - key: REDDIT_USER_AGENT
+        value: "job-application-assistant/1.0"

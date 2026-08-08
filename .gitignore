@@ -1,0 +1,37 @@
+# Environment / secrets
+.env
+.env.*
+*.env
+credentials.json
+*.key
+.credentials
+!.env.example
+!**/.env.example
+
+# Node / frontend
+node_modules/
+/frontend/build
+/frontend/dist
+dist/
+.cache/
+
+# Python / backend
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc
+*.pem
+.vercel
+
+# Personal source documents (contain contact info) - not needed in the repo,
+# their content is already seeded into backend/domain.py
+SidhanthJain_Resume_DataScience.pdf

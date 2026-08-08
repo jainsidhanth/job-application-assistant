@@ -1,0 +1,16 @@
+fastapi==0.110.1
+uvicorn==0.25.0
+motor==3.7.1
+# Unpinned: Claude Opus 5 / Sonnet 5 (adaptive thinking, output_config.effort,
+# web_search_20260209) need a current SDK release; pin once the app is stable.
+anthropic
+python-dotenv==1.2.2
+python-docx==1.2.0
+docxtpl==0.19.0
+httpx==0.28.1
+pydantic==2.13.4
+python-multipart==0.0.32
+pymongo==4.17.0
+dnspython==2.8.0
+asyncpraw==7.7.1
+rapidfuzz==3.11.0
